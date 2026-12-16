@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://supremekreaqueduct.github.io/fortnite-doomsday-event-timer-progress-tracke/sitemap.xml
